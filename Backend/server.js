@@ -52,13 +52,13 @@ app.use(errorHandler);
 
 //BOOOT//
 
-const PORT = process.env.PORT || 8000;
+const PORT = process.env.PORT || 3000;
 
 const start = async()=>{
     try{
         await connectDB();
         app.listen(PORT,()=>{
-            console.log(`TTP CRM API running on ${PORT}`)
+            console.log(`Nexora API running on ${PORT}`)
         });
     }catch(err){
         console.error("X Failed to start server",err.message);
