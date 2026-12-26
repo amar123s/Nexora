@@ -69,10 +69,18 @@ export function TopNav({ onMenuClick }) {
 
       {/* Right cluster */}
       <div className="ml-auto flex items-center gap-2">
-        <IconButton aria-label="Search" className="hidden sm:inline-flex">
+        <IconButton
+          aria-label="Search"
+          className="hidden sm:inline-flex"
+          onClick={() => window.location.href = "/leads"}
+        >
           <Search className="h-[18px] w-[18px]" />
         </IconButton>
-        <IconButton aria-label="Notifications" className="relative">
+        <IconButton
+          aria-label="Notifications"
+          className="relative"
+          onClick={() => window.location.href = "/tasks"}
+        >
           <Bell className="h-[18px] w-[18px]" />
           <span className="absolute right-2.5 top-2.5 h-2 w-2 rounded-full bg-brand-500 ring-2 ring-surface" />
         </IconButton>
