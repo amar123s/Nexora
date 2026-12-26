@@ -4,6 +4,7 @@
 
 Nexora brings essential CRM workflows into one workspace — from managing leads and contacts to tracking sales pipelines, organizing follow-ups, monitoring analytics, and generating AI-powered sales insights.
 
+- **Live Demo:** https://nexora.amarbholwankar19.workers.dev/
 - **Repository:** https://github.com/amar123s/Nexora
 
 ---
@@ -199,16 +200,19 @@ Configure the following values according to the variable names used in your appl
 | Variable | Description |
 |---|---|
 | `PORT` | Backend server port |
-| `MONGO_URI` | MongoDB connection string |
-| `JWT_SECRET` | Secret used for JWT authentication |
-| `GEMINI_API_KEY` | Google Gemini API key |
+| `NODE_ENV` | Application environment (`development` or `production`) |
 | `CLIENT_URL` | Allowed frontend origin |
+| `MONGO_URI` | MongoDB connection string |
+| `JWT` | Secret used for JWT authentication |
+| `JWT_EXPIRES_IN` | JWT token expiration duration |
+| `GEMINI_API_KEY` | Google Gemini API key |
+| `GEMINI_MODEL` | Google Gemini model name |
 
 **Frontend**
 
 | Variable | Description |
 |---|---|
-| API base URL variable | Backend API URL used by the frontend |
+| `VITE_API_URL` | Backend API base URL used by the frontend |
 
 Never commit `.env` files or expose API keys and authentication secrets.
 
