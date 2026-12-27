@@ -4,7 +4,7 @@
 
 Nexora brings essential CRM workflows into one workspace — from managing leads and contacts to tracking sales pipelines, organizing follow-ups, monitoring analytics, and generating AI-powered sales insights.
 
-- **Live Demo:** https://nexora.amarbholwankar19.workers.dev/
+- **Live Demo:** https://nexora.amarbholwankar19.workers.dev
 - **Repository:** https://github.com/amar123s/Nexora
 
 ---
