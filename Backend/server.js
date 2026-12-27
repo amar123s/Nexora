@@ -32,7 +32,7 @@ if(process.env.NODE_ENV !=="production") app.use(morgan("dev"));
 //Routess
 
 app.use("/api/health",(req,res)=>
-    res.json({sucess:true,status:"ok",service:"TTP CRM API"})
+    res.json({sucess:true,status:"ok",service:"Nexora CRM API"})
 );
 
 app.use("/api/auth",authRoutes);
