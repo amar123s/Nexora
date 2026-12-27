@@ -13,7 +13,7 @@ export function AuthShell({ children }) {
           <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-white/15">
             <Sparkles className="h-5 w-5" />
           </div>
-          <span className="font-display text-lg font-bold">Time To Program CRM</span>
+          <span className="font-display text-lg font-bold">Nexora CRM</span>
         </div>
 
         <div className="relative">
