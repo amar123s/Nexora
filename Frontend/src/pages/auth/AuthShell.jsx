@@ -42,7 +42,7 @@ export function AuthShell({ children }) {
         </div>
 
         <p className="relative text-xs text-white/50">
-          © {new Date().getFullYear()} Time To Program. All rights reserved.
+          © {new Date().getFullYear()} Nexora. All rights reserved.
         </p>
       </div>
 
